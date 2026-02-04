@@ -1,3 +1,0 @@
-- git flow branch 전략git commit 규칙
-- git commit convention
-- coding convention
