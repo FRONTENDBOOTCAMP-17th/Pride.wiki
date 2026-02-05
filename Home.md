@@ -9,7 +9,7 @@ Pride 프로젝트는 웹 UI/UX를 중심으로 한 우버 택시 웹사이트 �
 | 이름 | 역할 | GitHub |
 |----|----|----|
 | 박규나 | SM, 앱 다운로드 섹션 구현 | https://github.com/Gyu-me |
-| 임태형 |  |  |
+| 임태형 | sign-up 섹션 구현 | https://github.com/THLIMM |
 | 김도혁 | footer 영역 구현 | https://github.com/DoHyuk-Centric |
 | 박소유 |  |  |
 | 이동근 |  |  |
