@@ -1,8 +1,9 @@
 # 회고 2조 | Pride
 
 ## 프로젝트 개요
-Pride 프로젝트는 웹 UI/UX를 중심으로 한 우버 택시 웹사이트 클론 코딩을 목표로 한다.  
+Pride 프로젝트는 웹 UI/UX를 중심으로 한 우버 택시 웹사이트 클론 코딩을 목표로 한다.
 
+## [PRIDE](https://prideteam.netlify.app/)
 
 ## 팀원 구성
 
