@@ -1,1 +1,1 @@
-https://prideteam.netlify.app/
+https://likelionpride.netlify.app/
