@@ -31,4 +31,4 @@ Pride 프로젝트는 웹 UI/UX를 중심으로 한 우버 택시 웹사이트 �
 
 ---
 
-## [백로그 페이지](https://docs.google.com/spreadsheets/d/1WruvgiM1yein0UpkHALLQOQFSRQv0hWdcivYhg7vjx0/edit?usp=sharing)
+## [백로그](https://docs.google.com/spreadsheets/d/1WruvgiM1yein0UpkHALLQOQFSRQv0hWdcivYhg7vjx0/edit?usp=sharing)
